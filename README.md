@@ -1,21 +1,34 @@
-# 💫 About Me:
-🔭 I’m currently working on Full Stack Projects  
-🌱 I’m currently learning advanced MERN concepts  
-⚡ **Fun fact:** 
-   The MERN Stack is like a Pizza! 🍕🔥  
-   - 🍞 **MongoDB** – The crust that holds everything together (database).  
-   - 🍅 **Express.js** – The sauce that adds flavor (backend logic).  
-   - 🧀 **React** – The cheesy goodness that makes it look amazing (frontend UI).  
-   - 🔥 **Node.js** – The oven that bakes it all perfectly (server-side runtime).  
+<a href="https://adanghuman.site/"><picture><source media="(max-width: 767px)" srcset="assets/header-phone.svg"><img src="assets/header.svg" width="100%" alt="M. Adan Ghuman, full stack software engineer in Siegen, Germany"></picture></a>
 
-🔥I’m a curious and proactive individual who is passionate about building scalable web and mobile applications, 
-🚀constantly exploring new technologies to enhance my skills.
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/adan_ghuman) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/adan-ghuman-553740232) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:adanghuman23@gmail.com) 
+<p>
+  <a href="https://adanghuman.site/"><img src="assets/link-portfolio.svg" height="50" alt="View my portfolio"></a>
+  <a href="https://www.linkedin.com/in/muhammad-adan-ghuman-553740232/"><img src="assets/link-linkedin.svg" height="50" alt="LinkedIn"></a>
+  <a href="mailto:adanghuman23@gmail.com"><img src="assets/link-email.svg" height="50" alt="Email me"></a>
+</p>
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Ant-Design](https://img.shields.io/badge/-AntDesign-%230170FE?style=for-the-badge&logo=ant-design&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+I build complete products, from the interface to servers, data and deployment. In 2+ years of professional work I have shipped client web apps, inventory and order management systems, and backend services running in production.
 
-[![](https://visitcount.itsvg.in/api?id=Adan-Ghuman&icon=0&color=0)](https://visitcount.itsvg.in)
+I am now studying for an MSc in Quantum Science at the University of Siegen, and I am **looking for full stack software engineering opportunities in Germany**.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Journey
+
+<picture><source media="(max-width: 767px)" srcset="assets/journey-phone.svg"><img src="assets/journey.svg" width="100%" alt="Career route: Sialkot, Junior MERN Stack Developer at FabTechSol, Jun 2024 to Jul 2025; Karachi, Software Engineering Intern at Systems Limited, Sep to Dec 2025; Daska, Full Stack Software Engineer at Soby Agri Tech, Jan to Apr 2026; Lahore, Software Engineer at Synexify, Jun to Nov 2026; Germany, MSc Quantum Science at University of Siegen, Since Oct 2026"></picture>
+
+## Selected work
+
+<a href="https://dream-space-admin-panel-peb3.vercel.app/"><picture><source media="(max-width: 767px)" srcset="assets/dreamspace-phone.svg"><img src="assets/dreamspace.svg" width="100%" alt="DreamSpace: E-commerce admin dashboard. Products, orders, customer analytics and role-based team access, with cookie-based auth, rate limiting and a demo mode. Built with React, TypeScript, Node.js, MongoDB."></picture></a>
+
+<a href="https://echo-mind-wheat.vercel.app/"><picture><source media="(max-width: 767px)" srcset="assets/echomind-phone.svg"><img src="assets/echomind.svg" width="100%" alt="EchoMind: AI chat assistant with memory. Remembers you between sessions and answers from your own documents, with streaming replies and a choice of models. Built with Next.js, LangChain, PostgreSQL, pgvector."></picture></a>
+
+<a href="https://adanghuman.site/#projects"><picture><source media="(max-width: 767px)" srcset="assets/pingly-phone.svg"><img src="assets/pingly.svg" width="100%" alt="Pingly: Real-time chat for web and mobile. One monorepo for the mobile app, web client and server, with typing indicators, online presence and optimistic updates. Built with React Native, React, Socket.IO, MongoDB."></picture></a>
+
+## Skills and tools
+
+<table>
+  <tr><td><b>Languages</b></td><td>TypeScript, JavaScript, Ruby, Python, SQL</td></tr>
+  <tr><td><b>Frontend</b></td><td>React, Next.js, Redux Toolkit, Zustand, TanStack Query, Tailwind CSS</td></tr>
+  <tr><td><b>Backend</b></td><td>Ruby on Rails, Node.js, Express.js, Fastify, REST APIs, Socket.IO, microservices</td></tr>
+  <tr><td><b>Data</b></td><td>PostgreSQL, MongoDB, Redis, Prisma, pgvector</td></tr>
+  <tr><td><b>Cloud and delivery</b></td><td>AWS (EC2, S3, Lambda, Bedrock), Linux, Git, Buildkite, CI/CD</td></tr>
+  <tr><td><b>Monitoring</b></td><td>Datadog, Dependabot, incident management</td></tr>
+</table>
