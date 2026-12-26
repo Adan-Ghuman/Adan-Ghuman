@@ -17,7 +17,3 @@ I am now studying for an MSc in Quantum Science at the University of Siegen, and
 ## Skills and tools
 
 <picture><source media="(max-width: 767px)" srcset="assets/skills-phone.svg"><img src="assets/skills.svg" width="100%" alt="Languages: TypeScript, JavaScript, Ruby, Python, SQL. Frontend: React, Next.js, Redux Toolkit, Zustand, TanStack Query, Tailwind CSS. Backend: Ruby on Rails, Node.js, Express.js, Fastify, REST APIs, Socket.IO, Microservices. Data: PostgreSQL, MongoDB, Redis, Prisma, pgvector. Cloud: AWS (EC2, S3, Lambda, Bedrock), Linux, Git, Buildkite, CI/CD. Operations: Datadog, Dependabot, Incident management."></picture>
-
-## Contributions
-
-<picture><source media="(max-width: 767px)" srcset="assets/contributions-phone.svg"><img src="assets/contributions.svg" width="100%" alt="My GitHub contributions over the last year, drawn as a city with one building for every active day"></picture>
